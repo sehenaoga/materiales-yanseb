@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materiales YanSeb</title>
+  <meta name="description" content="Asesoría comercial y distribución de materiales para la construcción garantizando agilidad en el servicio y entrega.">
+  <style>
+    :root {
+      --bg: #f3f4f6;
+      --card: #ffffff;
+      --text: #2f3a2b;
+      --muted: #5b6657;
+      --green: #6b8e5a;
+      --purple: #6f3fa6;
+      --wa: #25d366;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      width: 100%;
+      max-width: 640px;
+      text-align: center;
+    }
+    .logo { width: 100%; max-width: 480px; height: auto; display: block; margin: 0 auto 8px; }
+    .description { font-size: 1.15rem; color: var(--muted); margin: 0 auto 36px; max-width: 34em; }
+    .contact {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px 20px;
+      box-shadow: 0 2px 14px rgba(0,0,0,.07);
+      border-top: 5px solid var(--purple);
+    }
+    .contact h2 { margin: 0 0 12px; font-size: 1.5rem; color: var(--purple); }
+    .owner { font-weight: 600; font-size: 1.2rem; margin: 0 0 14px; }
+    .contact a { color: var(--text); text-decoration: none; }
+    .contact a:hover, .contact a:focus-visible { color: var(--purple); text-decoration: underline; }
+    .row { margin: 8px 0; font-size: 1.1rem; word-break: break-word; }
+    .phone { display: inline-flex; align-items: center; gap: 10px; }
+    .phone svg { width: 28px; height: 28px; flex: none; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1d211b; --card: #272c25; --text: #eef1ec; --muted: #b9c2b5; --green: #9bc287; --purple: #b794e0; }
+      .logo { border-radius: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="logo.png" alt="Logo de Materiales YanSeb" width="704" height="308">
+
+    <!-- Mensaje personalizable: edite el texto de este párrafo -->
+    <p class="description">Asesoría comercial y distribución de materiales para la construcción garantizando agilidad en el servicio y entrega</p>
+
+    <section class="contact">
+      <h2>Contáctanos:</h2>
+      <p class="owner">Yanet Garcia Gonzalez</p>
+      <p class="row"><a href="mailto:materialesyanseb@gmail.com">materialesyanseb@gmail.com</a></p>
+      <p class="row">
+        <a class="phone" href="https://wa.me/573503983843" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al +57 350 398 38-43">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#25d366" d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.3.6 4.6 1.8 6.6L2.7 29.3l7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.3 0 13.2-5.9 13.2-13.2S23.300 2.700 16 2.700z"/><path fill="#fff" d="M22.700 19.300c-.4-.2-2.200-1.100-2.500-1.200-.3-.1-.6-.2-.8.200-.2.400-.9 1.200-1.100 1.400-.2.200-.4.300-.8.100-.4-.2-1.600-.6-3-1.900-1.100-1-1.900-2.200-2.100-2.600-.2-.4 0-.6.200-.8.200-.2.400-.4.600-.7.200-.2.200-.4.400-.7.100-.3.100-.5 0-.7-.1-.2-.8-2-1.100-2.700-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.100-1 .5-.3.400-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.2.200 2.600 4 6.400 5.600.9.400 1.600.6 2.100.8.900.3 1.700.2 2.300.1.700-.1 2.200-.9 2.500-1.800.3-.9.300-1.600.2-1.800-.1-.2-.3-.3-.7-.5z"/></svg>
+          <span>+57 350 398 38-43</span>
+        </a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
